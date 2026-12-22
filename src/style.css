@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+:root { font-family: 'DM Sans', sans-serif; font-synthesis: none; text-rendering: optimizeLegibility; }
+.font-display { font-family: 'Manrope', sans-serif; }
+.eyebrow { color: #748077; font-size: 10px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; }
+html { scroll-behavior: smooth; }

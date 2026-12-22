@@ -1,9 +1,12 @@
-<h1>Hi, I'm Benjamin Daniel!</h1>
+# Benjamin Daniel — Portfolio
 
+Personal portfolio for Benjamin Daniel. Built with React, Tailwind CSS, and Vite. It highlights my banking, record management, dispensary, and real estate projects.
 
+## Run locally
 
-[twitter]:https://x.com/danielbenosem
-[linkedin]: https://www.linkedin.com/in/daniel-b-472502220/
+```sh
+npm install
+npm run dev
+```
 
-
-
+The site is configured to deploy to GitHub Pages from the default branch.
